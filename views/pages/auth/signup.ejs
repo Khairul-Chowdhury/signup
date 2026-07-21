@@ -1,0 +1,45 @@
+<%- include('../../../partials/header.ejs') %>
+
+    <div class="container vh-100 d-flex justify-content-center align-items-center">
+        <div class="row w-100 justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                <div class="card shadow p-4">
+                    <h4 class="text-center mb-4">Create a new account</h4>
+
+                    <form action="/auth/signup" method="POST">
+
+                        <div class="mb-3">
+                            <label for="username">Username</label>
+                            <input type="text" class="form-control" name="username" id="username">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" class="form-control" name="email" id="email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="password">Password</label>
+                            <input type="password" class="form-control" name="password" id="password">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="cpassword">Confirm Password</label>
+                            <input type="password" class="form-control" name="cpassword" id="cpassword">
+                        </div>
+
+                        <button class="btn btn-primary w-100 my-3">
+                            Sign Up
+                        </button>
+
+                    </form>
+
+                    <p class="text-center my-3">Already Have An Account? <a href="/auth/login">Login Here</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<%- include('../../../partials/footer.ejs') %>
+</body>
+</html>
